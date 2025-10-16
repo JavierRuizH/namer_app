@@ -37,7 +37,7 @@ y comentado por **Javier Ruiz Hoyos**.
 1.  Clona este repositorio:
 
     ``` bash
-    git clone https://github.com/tu_usuario/namer_app.git
+    git clone https://github.com/JavierRuizH/namer_app.git
     cd namer_app
     ```
 
